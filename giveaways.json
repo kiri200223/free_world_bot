@@ -404,14 +404,6 @@
       "title": "Mysterious House (IndieGala) Giveaway",
       "source": "GamerPower"
     },
-    "gp_3860": {
-      "title": "Dead Age 2 (GOG) Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_2478": {
-      "title": "Boots Quest DX (itch.io) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_2109": {
       "title": "Tim-Tim 2: The Almighty Gnome (itch.io) Giveaway",
       "source": "GamerPower"
@@ -530,6 +522,46 @@
     },
     "rss_https://www.comss.ru/page.php?id=18762": {
       "title": "O&O DiskImage 21 Premium для Windows – бесплатная лицензия (пожизненная)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23175": {
+      "title": "Обзор Slax 2026.12: портативный Linux 499 МБ с Saved states",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=7798": {
+      "title": "WinX MediaTrans iPhone Manager – бесплатная лицензия для Windows",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=22183": {
+      "title": "Ashampoo WinOptimizer 28 – бесплатная лицензия (пожизненная)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23173": {
+      "title": "Perplexity обвинили в отслеживании пользователей браузера Comet после отключения сбора данных",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23174": {
+      "title": "Apple выпустила третьи бета-версии iOS 27.3, iPadOS 27.3 и macOS 27.3",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23172": {
+      "title": "Cursor стал Grok Build: SpaceXSI объединила продукты для программирования и переписала окно агентов",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23171": {
+      "title": "Вышел GE-Proton 11-16: исправлены сломанные в 11-15 шейдеры, контроллеры в Final Fantasy XIV и зависание EA app",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23170": {
+      "title": "Google Authenticator 5.2.2 вылетает на iOS 27: патч 5.2.3 уже вышел",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23169": {
+      "title": "Блокировка Claude в России: Anthropic ограничила доступ 90% аккаунтов",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23168": {
+      "title": "NVIDIA Personal AI Router 1.1.1 научился запускать модели в vLLM на Linux и Mac и загружать их с ModelScope",
       "source": "Comss / ПК"
     }
   }
