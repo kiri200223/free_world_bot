@@ -4,10 +4,6 @@
       "title": "World of Warships: Black Friday Giveaway",
       "source": "GamerPower"
     },
-    "gp_3852": {
-      "title": "Contractor: The Clean Up Part 2 (Epic Games) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3849": {
       "title": "Kettlebell: Inferno Hotel Afterimage Effect Key Giveaway",
       "source": "GamerPower"
@@ -308,18 +304,6 @@
       "title": "Dead Frontier 2 Survivor Starter Pack Key Giveaway",
       "source": "GamerPower"
     },
-    "gp_3858": {
-      "title": "A Tiny Sticker Tale (Mobile) Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_3857": {
-      "title": "Bread and Fred (Epic Games) Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_3856": {
-      "title": "Firestone: Free $100 Welcome Gift",
-      "source": "GamerPower"
-    },
     "gp_1262": {
       "title": "SMITE 3 Day Account Booster Key Giveaway",
       "source": "GamerPower"
@@ -404,10 +388,6 @@
       "title": "Mysterious House (IndieGala) Giveaway",
       "source": "GamerPower"
     },
-    "gp_2109": {
-      "title": "Tim-Tim 2: The Almighty Gnome (itch.io) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_42": {
       "title": "Overstep Skin Key Giveaway",
       "source": "GamerPower"
@@ -487,10 +467,6 @@
     "rss_https://www.comss.ru/page.php?id=23122": {
       "title": "Wine 11.23 добавил поддержку ARM64 macOS и VKD3D 2.2",
       "source": "Comss / ПК"
-    },
-    "gp_3865": {
-      "title": "OUTBREAK BREAKER (itch.io) Giveaway",
-      "source": "GamerPower"
     },
     "rss_https://www.comss.ru/page.php?id=23148": {
       "title": "Обновления Linux за неделю (23 – 29 ноября 2026 года): релизы дистрибутивов, драйверы и приложения",
@@ -606,6 +582,70 @@
     },
     "rss_https://www.comss.ru/page.php?id=23200": {
       "title": "TouchShield защищает Google Pixel от случайных нажатий без root",
+      "source": "Comss / ПК"
+    },
+    "gp_1294": {
+      "title": "Die Young (IndieGala) Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3871": {
+      "title": "World of Warships: Holiday Pack Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3870": {
+      "title": "Hidden around the World (Mobile) Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3869": {
+      "title": "Strange Antiquities (Epic Games) Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3825": {
+      "title": "MAFIA HOTEL (Epic Games) Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3868": {
+      "title": "3on3 FreeStyle: 10th Anniversary Memory Pack Steam Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3867": {
+      "title": "Edge of Memories - Legacy Costume Pack Steam Giveaway",
+      "source": "GamerPower"
+    },
+    "rss_https://www.comss.ru/page.php?id=10781": {
+      "title": "Nero TuneItUp Pro – бесплатная лицензия на 1 год",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23226": {
+      "title": "Abelssoft ScreenVideo 2027 – бесплатная лицензия (пожизненная)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23225": {
+      "title": "Обзор NeuralScreen 2.7: DLSS 5 для всего экрана на GeForce RTX 5080 и RTX 4080 Super",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23224": {
+      "title": "Microsoft подтвердила сбой Autodesk Desktop Connector после обновления Windows 11",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23223": {
+      "title": "Kimi Code CLI 2.9.0 и Desktop 1.6.0: политики организации, рабочие копии Git для сеансов и полноэкранный терминал",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23222": {
+      "title": "Windows 11 может не загрузиться после обновления из-за устаревшего драйвера PxHlpa64.sys",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23221": {
+      "title": "АНБ призвало срочно переходить на постквантовую криптографию: ИИ-компании сообщили об угрозе шифрованию",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23218": {
+      "title": "Обзор Wireshark 5.0: тест на Windows 11 и практическое руководство",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23220": {
+      "title": "Xiaomi начала продавать в России стиральные машины Mijia на 8–12,5 кг и холодильник Side-by-Side 603L",
       "source": "Comss / ПК"
     }
   }
