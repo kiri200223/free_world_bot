@@ -647,6 +647,50 @@
     "rss_https://www.comss.ru/page.php?id=23220": {
       "title": "Xiaomi начала продавать в России стиральные машины Mijia на 8–12,5 кг и холодильник Side-by-Side 603L",
       "source": "Comss / ПК"
+    },
+    "gp_3872": {
+      "title": "DUNK Playtest Steam Key Giveaway",
+      "source": "GamerPower"
+    },
+    "rss_https://www.comss.ru/page.php?id=23252": {
+      "title": "Обновление Intel Graphics Driver 32.0.101.7095 WHQL для Intel Core 11–14-го поколения. Поддержка Windows 11, версия 26H2",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23251": {
+      "title": "Copilot Code стал доступен инсайдерам: приложение Copilot для Windows собирает программы и сайты по описанию",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23250": {
+      "title": "RDMA через USB4 в Windows 11: несколько ПК можно объединить для запуска одной большой ИИ-модели",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23249": {
+      "title": "Обновление KB5135629 (Build 28020.3711) для Windows 11, версия 26H1 (Beta)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23248": {
+      "title": "Обновление KB5135634 (Build 26320.10137) для Windows 11, версия 26H2 (Beta)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23247": {
+      "title": "Обновление KB5135633 (Build 28120.3722) для Windows 11, версия 26H1 (Experimental)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23246": {
+      "title": "Обновление KB5135630 (Build 26340.10147) для Windows 11, версия 26H2 (Experimental)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23245": {
+      "title": "Windows 11 Insider Preview Build 29716.1013 Experimental (Future Platforms) доступен для тестирования",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23244": {
+      "title": "Вышел VKD3D-Proton 3.2: больше новых игр на Direct3D 12 заработает в Proton сразу после выхода",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23241": {
+      "title": "Amuse AI 4.1.0: подробные промпты от локальной языковой модели, пресеты настроек и новый движок Vision.cpp",
+      "source": "Comss / ПК"
     }
   }
 }
