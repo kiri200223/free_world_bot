@@ -1,9 +1,5 @@
 {
   "giveaways": {
-    "gp_3855": {
-      "title": "World of Warships: Black Friday Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3849": {
       "title": "Kettlebell: Inferno Hotel Afterimage Effect Key Giveaway",
       "source": "GamerPower"
@@ -50,10 +46,6 @@
     },
     "gp_3785": {
       "title": "RIDE 6 Welcome Bikes Pack Steam Key Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_3783": {
-      "title": "Aniimo Gift Pack Key Giveaway",
       "source": "GamerPower"
     },
     "gp_3324": {
@@ -376,10 +368,6 @@
       "title": "Lonely in the Winter (itch.io) Giveaway",
       "source": "GamerPower"
     },
-    "gp_3862": {
-      "title": "Ba Bị (itch.io) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3861": {
       "title": "Rulebound (itch.io) Giveaway",
       "source": "GamerPower"
@@ -540,10 +528,6 @@
       "title": "NVIDIA Personal AI Router 1.1.1 научился запускать модели в vLLM на Linux и Mac и загружать их с ModelScope",
       "source": "Comss / ПК"
     },
-    "gp_3866": {
-      "title": "Overclocked: A History of Violence (GOG) Giveaway",
-      "source": "GamerPower"
-    },
     "rss_https://www.comss.ru/page.php?id=23208": {
       "title": "Telegram запустил ленту новостей с рекомендациями «Для вас»",
       "source": "Comss / ПК"
@@ -690,6 +674,46 @@
     },
     "rss_https://www.comss.ru/page.php?id=23241": {
       "title": "Amuse AI 4.1.0: подробные промпты от локальной языковой модели, пресеты настроек и новый движок Vision.cpp",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23270": {
+      "title": "Релиз дистрибутива MiniOS 6.0.0: новая панель Xfce, 32-битные сборки и классическая установка на диск",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23269": {
+      "title": "Anthropic тестирует новые чекпоинты Opus Next и Sonnet Next",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23268": {
+      "title": "Samsung Android 18 и One UI 10: какие 55 Galaxy получат обновление",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23267": {
+      "title": "Уязвимости в шифровании, о которых предупреждало АНБ, нашли OpenAI и Anthropic при тестировании новых моделей ИИ",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23266": {
+      "title": "Обзор Ultramarine Linux 45: тест KDE Plasma 6.8 на базе Fedora 45",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23265": {
+      "title": "Открытый драйвер для видеокарт NVIDIA на Rust начали разрабатывать для Windows",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23264": {
+      "title": "AMD разрабатывает нейронный рендеринг, как ответ на DLSS 5, и расширит поддержку FSR",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23263": {
+      "title": "Вышел Ultramarine Linux 45 на базе Fedora без Budgie и LibreOffice",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23262": {
+      "title": "В Android 18 для Google Pixel появится выключение двойным нажатием",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23261": {
+      "title": "В Android 18 Beta 1 нашли код выключения экрана двойным нажатием",
       "source": "Comss / ПК"
     }
   }
