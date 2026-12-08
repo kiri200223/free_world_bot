@@ -79,12 +79,26 @@ async def fetch_software_rss() -> List[Dict]:
     return all_rss_items
 
 async def get_all_giveaways() -> List[Dict]:
-    """Объединяет все актуальные активные раздачи."""
+    """Объединяет все актуальные активные раздачи и фильтрует их."""
     games, software = await asyncio.gather(
         fetch_gamerpower_games(),
         fetch_software_rss()
     )
-    return games + software
+    all_items = games + software
+
+    def is_valid(item):
+        # Only games
+        if item["type"] != "Игра":
+            return False
+        # Only free
+        if item["worth"] not in ("Бесплатно", "Free", "0"):
+            return False
+        # Ensure there is an end date (fresh)
+        if not item["end_date"] or item["end_date"] == "Не указано":
+            return False
+        return True
+
+    return [item for item in all_items if is_valid(item)]
 
 async def get_active_gamerpower_ids() -> Set[str]:
     """
