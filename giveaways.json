@@ -56,10 +56,6 @@
       "title": "Leaper (IndieGala) Giveaway",
       "source": "GamerPower"
     },
-    "gp_3728": {
-      "title": "Reverse: 1999 Bonus Pack Key Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3719": {
       "title": "Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway",
       "source": "GamerPower"
@@ -94,10 +90,6 @@
     },
     "gp_3624": {
       "title": "Without a Hitch UFO Hat Key Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_1920": {
-      "title": "Genshin Impact: New Primogems Codes",
       "source": "GamerPower"
     },
     "gp_3592": {
@@ -580,10 +572,6 @@
       "title": "Strange Antiquities (Epic Games) Giveaway",
       "source": "GamerPower"
     },
-    "gp_3825": {
-      "title": "MAFIA HOTEL (Epic Games) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3868": {
       "title": "3on3 FreeStyle: 10th Anniversary Memory Pack Steam Giveaway",
       "source": "GamerPower"
@@ -742,6 +730,54 @@
     },
     "rss_https://www.comss.ru/page.php?id=23272": {
       "title": "Google Antigravity: 5 млн пользователей в неделю, сброс лимитов Gemini и терминал с Git у облачных агентов",
+      "source": "Comss / ПК"
+    },
+    "gp_3874": {
+      "title": "Zi (Epic Games) Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3873": {
+      "title": "Julai (Epic Games) Giveaway",
+      "source": "GamerPower"
+    },
+    "rss_https://www.comss.ru/page.php?id=23308": {
+      "title": "Intel выпустила Killer Performance Suite 50.26.1103.2762 с Wi-Fi-драйвером 24.90.0.3 и поддержкой Windows 11, версии 26H1 и 26H2",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23307": {
+      "title": "Новая версия Firefox 162 и обновления Firefox ESR 153.9.0 и 115.47.0 доступны для загрузки",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23306": {
+      "title": "Обновление Intel Wireless Bluetooth Drivers 24.90.0 для Windows 11 и Windows 10: поддержка Intel Wi-Fi 6E AX221",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23305": {
+      "title": "Обновление Intel Wi-Fi Drivers 24.90.0 для Windows 11 и Windows 10: поддержка Intel Wi-Fi 6E AX221",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23304": {
+      "title": "Apple выпустила релиз-кандидаты iOS 27.3, iPadOS 27.3 и macOS 27.3",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23303": {
+      "title": "Торвальдс исправил зависание Wi-Fi в Linux 7.4 однострочным патчем",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23302": {
+      "title": "Samsung Galaxy A24 получил обновление One UI 9.0 на базе Android 17. Что нового",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23301": {
+      "title": "AdGuard Home 1.0.2 устраняет уязвимость, которая позволяет одним DNS-запросом вывести сервер из строя",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23300": {
+      "title": "TeamViewer 15.84.7 устраняет критическую уязвимость, которая позволяет выполнить код по сети",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23292": {
+      "title": "ZeroHook: снижение фоновой нагрузки на Windows ПК в играх",
       "source": "Comss / ПК"
     }
   }
