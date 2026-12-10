@@ -20,6 +20,7 @@ async def fetch_gamerpower_games() -> List[Dict]:
             async with session.get(url, timeout=aiohttp.ClientTimeout(total=15)) as response:
                 if response.status == 200:
                     data = await response.json()
+                    print(f"[DEBUG] GamerPower API вернул {len(data)} записей")
                     for item in data:
                         giveaways.append({
                             "id": f"gp_{item.get('id')}",
@@ -31,9 +32,11 @@ async def fetch_gamerpower_games() -> List[Dict]:
                             "type": "Игра",
                             "source": "GamerPower",
                             "worth": item.get("worth", "Бесплатно"),
-                            "end_date": item.get("end_date", "Не указано"),
+                            "end_date": item.get("end_date", ""),
                             "image": item.get("image")
                         })
+                else:
+                    print(f"[!] GamerPower API вернул статус {response.status}")
     except Exception as e:
         print(f"[!] Ошибка загрузки GamerPower: {e}")
 
@@ -79,26 +82,23 @@ async def fetch_software_rss() -> List[Dict]:
     return all_rss_items
 
 async def get_all_giveaways() -> List[Dict]:
-    """Объединяет все актуальные активные раздачи и фильтрует их."""
+    """Объединяет все актуальные активные раздачи."""
     games, software = await asyncio.gather(
         fetch_gamerpower_games(),
         fetch_software_rss()
     )
     all_items = games + software
+    print(f"[DEBUG] Всего получено до фильтра: {len(all_items)} (игр: {len(games)}, софта: {len(software)})")
 
     def is_valid(item):
-        # Only games
-        if item["type"] != "Игра":
-            return False
-        # Only free
-        if item["worth"] not in ("Бесплатно", "Free", "0"):
-            return False
-        # Ensure there is an end date (fresh)
-        if not item["end_date"] or item["end_date"] == "Не указано":
+        # Только базовая проверка — есть ли id и название
+        if not item.get("id") or not item.get("title"):
             return False
         return True
 
-    return [item for item in all_items if is_valid(item)]
+    valid = [item for item in all_items if is_valid(item)]
+    print(f"[DEBUG] После фильтра осталось: {len(valid)}")
+    return valid
 
 async def get_active_gamerpower_ids() -> Set[str]:
     """
