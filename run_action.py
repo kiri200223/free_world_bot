@@ -1,5 +1,6 @@
 import asyncio
 import logging
+import os
 from aiogram import Bot
 from aiogram.enums import ParseMode
 from aiogram.client.default import DefaultBotProperties
@@ -22,13 +23,19 @@ async def run_once():
 
     bot = Bot(token=BOT_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
 
-    # 1. Очистка неактуальных раздач
+    # 1. Полная очистка базы (если включена через переменную CLEAR_ALL=1)
+    clear_all = os.getenv("CLEAR_ALL", "0") == "1"
+    if clear_all:
+        removed_all = state.clear_all_giveaways()
+        logging.info(f"Полная очистка базы: удалено {removed_all} раздач")
+
+    # 2. Очистка неактуальных раздач (тех, которых больше нет в API)
     logging.info("Очистка неактуальных раздач...")
     active_gp_ids = await get_active_gamerpower_ids()
     removed = state.clean_expired(active_gp_ids)
     logging.info(f"Удалено неактуальных раздач: {removed}")
 
-    # 2. Получение всех текущих раздач
+    # 3. Получение всех текущих раздач
     logging.info("Получение раздач...")
     giveaways = await get_all_giveaways()
     new_count = 0

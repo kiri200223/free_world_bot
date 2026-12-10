@@ -51,3 +51,15 @@ def clean_expired(active_gp_ids: Set[str]):
 
     save_data(data)
     return len(to_delete)
+
+
+def clear_all_giveaways() -> int:
+    """
+    Полностью очищает базу отправленных раздач.
+    После этого все раздачи могут быть отправлены повторно.
+    Возвращает количество удалённых записей.
+    """
+    data = load_data()
+    count = len(data.get("giveaways", {}))
+    save_data({"giveaways": {}})
+    return count
