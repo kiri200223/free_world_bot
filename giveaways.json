@@ -224,14 +224,6 @@
       "title": "3on3 FreeStyle: Beginner's Starter Kit (Steam) Giveaway",
       "source": "GamerPower"
     },
-    "gp_3882": {
-      "title": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_3881": {
-      "title": "Dying Light - Hellraid (Epic Games) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3880": {
       "title": "Horn (Mobile) Giveaway",
       "source": "GamerPower"
@@ -383,6 +375,86 @@
     "gp_555": {
       "title": "DRAG: Special Event Key Giveaway",
       "source": "GamerPower"
+    },
+    "gp_502": {
+      "title": "World of Tanks: 600 Gold + Tank Invite Code",
+      "source": "GamerPower"
+    },
+    "gp_457": {
+      "title": "Two Point Hospital: SEGA 60th Items DLC",
+      "source": "GamerPower"
+    },
+    "gp_383": {
+      "title": "Causa, Voices of the Dusk Game Packs Bundle Keys",
+      "source": "GamerPower"
+    },
+    "gp_157": {
+      "title": "Free Bomb Bots Arena Gift Pack Keys",
+      "source": "GamerPower"
+    },
+    "gp_27": {
+      "title": "SUPER CIRCUIT BREAKERS - PAYNE",
+      "source": "GamerPower"
+    },
+    "gp_40": {
+      "title": "Payday 2: Free In-game Items Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_16": {
+      "title": "Collective Free Hero Skin Key",
+      "source": "GamerPower"
+    },
+    "gp_152": {
+      "title": "Dream of Mirror Online Summer Fun DLC Pack Steam Keys",
+      "source": "GamerPower"
+    },
+    "gp_42": {
+      "title": "Overstep Skin Key Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_9": {
+      "title": "Free Rocket League Codes",
+      "source": "GamerPower"
+    },
+    "gp_7": {
+      "title": "Destiny 2: Free Emblem Codes",
+      "source": "GamerPower"
+    },
+    "gp_6": {
+      "title": "Warframe Free Promo Codes",
+      "source": "GamerPower"
+    },
+    "gp_5": {
+      "title": "Farming Simulator 2017: Free Horsch Agrovation DLC",
+      "source": "GamerPower"
+    },
+    "rss_https://www.comss.ru/page.php?id=23414": {
+      "title": "MidnightBSD 4.1 вышла с проверкой возраста: как работает и как отключить",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23413": {
+      "title": "Официальные ISO-образы Windows 11, версия 26H2 (сборка 26300.10251) доступны через Media Creation Tool",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23412": {
+      "title": "Крупное обновление FluentCleaner: бесплатная альтернатива CCleaner получила плагины и единый движок очистки",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23411": {
+      "title": "Вышел GE-Proton 11-18: DXVK 3.2.1, исправления для DualShock 4 и DualSense и новые окна выбора файла",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23410": {
+      "title": "ИИ-ассистент OpenClaw получил полную поддержку GPT-6.3 Astra по подписке ChatGPT",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23409": {
+      "title": "Внеплановые обновления KB5143899 и KB5143901 исправили звонки через Bluetooth в Windows 11",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23408": {
+      "title": "ИИ-агент Pi получил поддержку GPT-6.3 Astra и уровни рассуждений из llama.cpp",
+      "source": "Comss / ПК"
     }
   }
 }
