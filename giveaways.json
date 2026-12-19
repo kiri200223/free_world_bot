@@ -432,16 +432,8 @@
       "title": "Vampire Party (Steam) Giveaway",
       "source": "GamerPower"
     },
-    "gp_3895": {
-      "title": "PlateUp! (Epic Games) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3894": {
       "title": "Circle Empires (GOG) Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_2994": {
-      "title": "Breathedge (Steam) Key Giveaway",
       "source": "GamerPower"
     },
     "gp_3893": {
@@ -503,6 +495,62 @@
     "gp_7": {
       "title": "Destiny 2: Free Emblem Codes",
       "source": "GamerPower"
+    },
+    "gp_3899": {
+      "title": "1000xRESIST (Epic Games) Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3898": {
+      "title": "Town of illustive (STOVE) Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_6": {
+      "title": "Warframe Free Promo Codes",
+      "source": "GamerPower"
+    },
+    "gp_5": {
+      "title": "Farming Simulator 2017: Free Horsch Agrovation DLC",
+      "source": "GamerPower"
+    },
+    "rss_https://www.comss.ru/page.php?id=23555": {
+      "title": "Skydive появился в ChatGPT для Windows: подписчики Plus могут попробовать его бесплатно до 2 января",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=11549": {
+      "title": "Как скачать ISO-образ Windows 11 или Windows 10 с помощью приложения UUP dump (локального сервера)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23554": {
+      "title": "Ashampoo UnInstaller 16 – бесплатная лицензия (пожизненная)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23553": {
+      "title": "Бета-драйвер NVIDIA Vulkan 621.73.07 для Linux и 621.72 для Windows, ноутбуков и мини-ПК на RTX Spark",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23552": {
+      "title": "Wine 12.0-rc3 исправил 50 ошибок, включая баг 19-летней давности",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23551": {
+      "title": "Самый легкий антивирус для Windows 11: McAfee, K7 и Kaspersky – тест AV-Comparatives",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23530": {
+      "title": "Плагин Acronis Backup для cPanel и WHM устраняет две уязвимости, которые уже используют в атаках",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23549": {
+      "title": "KDE Plasma 6.9 ускорит работу внешних мониторов и получит DNS over TLS",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23548": {
+      "title": "Европа получит аналог Let’s Encrypt с постквантовыми сертификатами",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23547": {
+      "title": "OpenAI выпустила GPT-Live-1.2 с поддержкой русского языка в ChatGPT",
+      "source": "Comss / ПК"
     }
   }
 }
