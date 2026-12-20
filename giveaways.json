@@ -268,10 +268,6 @@
       "title": "Magic: The Gathering Arena Sliver Overlord Sleeve Key Giveaway",
       "source": "GamerPower"
     },
-    "gp_3829": {
-      "title": "MOLOKAUST (itch.io) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3112": {
       "title": "ScreenPlay CCG: Box Office Bundle Key Giveaway",
       "source": "GamerPower"
@@ -424,20 +420,8 @@
       "title": "World Of Warships Godzilla vs. Kong Supply Drop Key",
       "source": "GamerPower"
     },
-    "gp_3897": {
-      "title": "HITMAN WOA: The Undying Pack (Steam) Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_3896": {
-      "title": "Vampire Party (Steam) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3894": {
       "title": "Circle Empires (GOG) Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_3893": {
-      "title": "Nightholme Playtest (Steam) Key Giveaway",
       "source": "GamerPower"
     },
     "gp_785": {
@@ -496,14 +480,6 @@
       "title": "Destiny 2: Free Emblem Codes",
       "source": "GamerPower"
     },
-    "gp_3899": {
-      "title": "1000xRESIST (Epic Games) Giveaway",
-      "source": "GamerPower"
-    },
-    "gp_3898": {
-      "title": "Town of illustive (STOVE) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_6": {
       "title": "Warframe Free Promo Codes",
       "source": "GamerPower"
@@ -550,6 +526,54 @@
     },
     "rss_https://www.comss.ru/page.php?id=23547": {
       "title": "OpenAI выпустила GPT-Live-1.2 с поддержкой русского языка в ChatGPT",
+      "source": "Comss / ПК"
+    },
+    "gp_3901": {
+      "title": "Graveyard Keeper (Epic Games) Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3900": {
+      "title": "Bebok Invasion (Xbox) Giveaway",
+      "source": "GamerPower"
+    },
+    "rss_https://www.comss.ru/page.php?id=23558": {
+      "title": "Обновление Amuse AI: создание изображений, музыки и видео на NPU AMD Ryzen AI (XDNA 2) через FastFlowLM",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23565": {
+      "title": "Microsoft снова оптимизирует потребление памяти в Windows 11: инсайдеры получат улучшения в январе",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23564": {
+      "title": "При установке Windows 11 по-прежнему можно включить старый экран из Windows 10",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23562": {
+      "title": "Обновления Samsung Galaxy (14 – 20 декабря 2026): декабрьский патч для Galaxy S26 FE, Z Fold8 и планшетов",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23561": {
+      "title": "Обновления Linux за неделю (14 – 20 декабря 2026 года): релизы дистрибутивов, драйверы и приложения",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=4958": {
+      "title": "O&O SafeErase 21 Professional – бесплатная лицензия (пожизненная)",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23560": {
+      "title": "В KDE Oxygen Labs показали прототипы интерфейса с тенями и текстурой песка",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23559": {
+      "title": "Обзор NETworkManager: 29 бесплатных сетевых утилит для Windows 11 в одном окне",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23557": {
+      "title": "AntiSpy 2 Light – бесплатная лицензия на 1 год. Антишпион для Windows 11 и Windows 10",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23556": {
+      "title": "Создатель GE-Proton выпустил нативный клиент Battle.net для Linux",
       "source": "Comss / ПК"
     }
   }
