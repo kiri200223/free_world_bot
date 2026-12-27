@@ -428,10 +428,6 @@
       "title": "Crown: Neon Rox Skin Key Giveaway",
       "source": "GamerPower"
     },
-    "gp_3917": {
-      "title": "UNBEATABLE (Epic Games) Giveaway",
-      "source": "GamerPower"
-    },
     "gp_3555": {
       "title": "Together After Dark (Epic Games) Giveaway",
       "source": "GamerPower"
@@ -507,6 +503,54 @@
     "gp_5": {
       "title": "Farming Simulator 2017: Free Horsch Agrovation DLC",
       "source": "GamerPower"
+    },
+    "gp_3919": {
+      "title": "Two Skateboards Driving Simulator (Epic Games) Giveaway",
+      "source": "GamerPower"
+    },
+    "gp_3918": {
+      "title": "Monument Valley 3 (Epic Games) Giveaway",
+      "source": "GamerPower"
+    },
+    "rss_https://www.comss.ru/page.php?id=23709": {
+      "title": "Google запрещает использовать Gemini для взлома шифрования: ограничения появились в моделях Carbon и Neon",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23708": {
+      "title": "Обновления Linux за неделю (21 – 27 декабря 2026 года): релизы дистрибутивов, драйверы и приложения",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23707": {
+      "title": "Обновления Samsung Galaxy (21 – 27 декабря 2026): декабрьский патч для Galaxy S24, S23, Z Fold7 и Z Flip7",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23705": {
+      "title": "В Windows 11 нашли скрытый «Режим бога»: как открыть все настройки на одной странице",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23706": {
+      "title": "Sinty Desktop для Linux: тест оболочки и настройка Alt+Shift",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23704": {
+      "title": "На Android запустили программы Windows для Intel и AMD",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23703": {
+      "title": "Исходники Windows 3.1 утекли в сеть с пасхалкой про Гейба Ньюэлла",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23702": {
+      "title": "На Xiaomi с портом iOS 26 заработал подэкранный Touch ID",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23701": {
+      "title": "Политика PlayStation разрешила Sony обучать ИИ на данных игроков",
+      "source": "Comss / ПК"
+    },
+    "rss_https://www.comss.ru/page.php?id=23696": {
+      "title": "Обзор Fort Firewall: бесплатный фаервол для Windows с контролем программ, лимитами скорости и блокировкой рекламы",
+      "source": "Comss / ПК"
     }
   }
 }
